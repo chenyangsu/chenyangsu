@@ -39,10 +39,10 @@
 
 ### Recognition
 
-- **Anthropic grantee** - $50,000 USD in Claude compute credits (2026)
-- **Seed funding from Sanjit Biswas** - $25,000 USD (2026)
-- **ICLR 2021 Spotlight** (top 5.6%) - [Regularized Inverse Reinforcement Learning](https://openreview.net/forum?id=HgLO8yalfwc), from Joelle Pineau's lab at Mila
-- **XPRIZE Pandemic Response Challenge world finalist** ($500K USD prize) - with a Mila team (2021)
+- **Anthropic** - $50,000 USD
+- **Seed funding from Sanjit Biswas** - $25,000 USD
+- **ICLR 2021 Spotlight** (top 5.6%) - [Regularized Inverse Reinforcement Learning](https://openreview.net/forum?id=HgLO8yalfwc), from Joelle Pineau lab at Mila
+- **XPRIZE Pandemic Response Challenge world finalist** ($500K USD prize) - with a Mila team
 - **Invited speaker** - Broad Institute of MIT and Harvard, Stanford School of Medicine, Academia Sinica, National Taiwan University ([all talks](https://chenyangsu.github.io/#talks))
 
 ### Media
