@@ -23,8 +23,7 @@
 - **Testing AI agents** - building [clinical-agent-evals](https://github.com/chenyangsu/clinical-agent-evals), a benchmark that scores an agent by the state it leaves in a simulated EHR
 - **Shipping small tools** - [citecheck](https://github.com/sunami-lab/citecheck) catches hallucinated references by checking every `.bib` entry against Semantic Scholar, OpenAlex, Crossref and arXiv (`pip install citecheck-refs`)
 - **Contributing to open benchmarks** - hardening task validation and review tooling for [AI4S-Bench](https://github.com/AI4S-Bench/ai4s-benchmark)
-- **Working on open math problems** - submitting Lean 4 proofs to [Left to Solve](https://lefttosolve.com) ([open-math-agents](https://github.com/lefttosolve2/open-math-agents)), a catalogue of open math problems where a proof checker decides what counts
-- **Contributed to P-Accept** - 25 merged pull requests to [P-Accept](https://github.com/mikutyan4/P-Accept), which estimates a paper's acceptance probability at ICLR, NeurIPS and ICML, fixing its blinding, calibration and peer ranking
+- **Open source** - contributing to [Left to Solve](https://lefttosolve.com) (open math problems) and contributed to [P-Accept](https://github.com/mikutyan4/P-Accept)
 - **Writing** - essays on AI agents and on building a research career, on [my blog](https://chenyangsu.github.io/blog/)
 
 ## Latest Blog Posts
