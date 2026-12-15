@@ -65,3 +65,11 @@
 > "Execution is everything."
 >
 > "Stop trying to impress others and stop making excuses. Focus on doing what is asked of you, and show that you can contribute to a team."
+
+**Borrowed from Charlie Munger and Warren Buffett**
+
+- **Above all:** act with integrity and hold yourself to a higher standard. Write your own obituary now, and live as you want to be remembered.
+- **From Charlie:** think independently, explore the world, be patient, and build a web of deserved trust with high-quality people.
+- **From Warren:** stay positioned to take advantage of opportunity, say no, keep your head when others lose theirs, and live simply and enjoyably.
+
+*As Shane Parrish listed them in [What Warren & Charlie Taught Me](https://fs.blog/brain-food/december-6-2026/) (Brain Food No. 710, 6 Dec 2026).*
